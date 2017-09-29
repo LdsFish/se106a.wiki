@@ -6,6 +6,6 @@ https://www.ted.com/talks/linus_torvalds_the_mind_behind_linux?language=zh-tw
 https://www.udacity.com/course/how-to-use-git-and-github--ud775  
 比對文件差異  
 * windows可用FC
-* mac&linus可用diff
+* mac&linus可用diff (可再加-u讓結果更易閱讀)
 
 exercise
