@@ -9,3 +9,6 @@ https://www.udacity.com/course/how-to-use-git-and-github--ud775
 * mac&linus可用diff (可再加-u讓結果更易閱讀)
 
 exercise
+
+課程狀況排除  
+Windows PowerShel
