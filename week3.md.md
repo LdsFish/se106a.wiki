@@ -13,4 +13,8 @@ exercise
 課程狀況排除  
 Windows PowerShell
 
-UML
+UML  
+https://www.youtube.com/watch?v=ISCleyJiOA0
+
+Scrum  
+https://www.youtube.com/watch?v=rIaz-l1Kf8w
