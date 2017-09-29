@@ -1,4 +1,4 @@
-Linus Torvalds的ted訪談
+Linus Torvalds的ted訪談  
 https://www.youtube.com/watch?v=o8NPllzkFhE  
 https://www.ted.com/talks/linus_torvalds_the_mind_behind_linux?language=zh-tw
 
