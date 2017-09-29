@@ -2,6 +2,7 @@ Linus Torvalds的ted訪談
 https://www.youtube.com/watch?v=o8NPllzkFhE  
 https://www.ted.com/talks/linus_torvalds_the_mind_behind_linux?language=zh-tw
 
+版本控制的udacity課程  
 https://www.udacity.com/course/how-to-use-git-and-github--ud775  
 比對文件差異  
 * windows可用FC
